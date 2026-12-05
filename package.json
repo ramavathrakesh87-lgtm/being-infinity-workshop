@@ -4,7 +4,10 @@
   "description": "",
   "main": "server.js",
   "scripts": {
+<<<<<<< HEAD
     "start": "node server.js",
+=======
+>>>>>>> 963e869d5b7f18b83b4115d8912a1aff23429876
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
