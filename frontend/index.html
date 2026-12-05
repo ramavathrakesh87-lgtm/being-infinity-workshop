@@ -3,22 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>User Profile</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <div id=""navbar">
-        <a href="home">Home</a>
-        <a href="about">About</a>
-        <a href="contact">Contact</a>
-    </div>  
-  <center> <div id="user-container">
-        <img src="john.jpg" alt="John Doe" id="user-image">
-        <h3 id="user-name">John Doe</h3>
-        <p id="user-gender">Male</p>
-        <button onclick="toggleUser()">Toggle user</button>
-        <button onclick="randomUser()">Random user</button>
-    </div></center>
+
+    <div id="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <center>
+        <div id="user-container">
+            <img src="john.jpg" alt="John Doe" id="user-image">
+            <h3 id="user-name">John Doe</h3>
+            <p id="user-gender">Male</p>
+
+            <button onclick="toggleUser()">Toggle User</button>
+            <button onclick="randomUser()">Random User</button>
+        </div>
+    </center>
+
     <script src="index.js"></script>
 </body>
 </html>
