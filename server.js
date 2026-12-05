@@ -1,6 +1,11 @@
-const express=require('express');
-const app=express();
-const port=process.env.PORT ||3000;
+const express = require("express");
+const path = require("path");
 
-console.log("Iam in server.js file");
-console.log("Iam in earth");
+const app = express();
+const port = process.env.PORT || 3000;
+
+app.use(express.static(path.join(__dirname, "frontend")));
+
+app.listen(port, () => {
+    console.log(`Server running at http://localhost:${port}`);
+});
